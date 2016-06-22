@@ -1,6 +1,7 @@
 Project to retrieve information from the Asociación de Administradores de Fondos Mutuos de Chile, with this information I hope to improve my investments decisions. To add more value to the project I decided to use the following frameworks, procedures and tecnologies.
 
-* [Scrum](http://scrumtrainingseries.com/) 
+* [Scrum](http://scrumtrainingseries.com/)
+* [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 * [Maven](https://maven.apache.org/)
 * [Hibernate ORM](http://hibernate.org/orm/)
 
